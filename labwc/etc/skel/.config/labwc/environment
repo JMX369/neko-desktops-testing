@@ -58,21 +58,11 @@ XCURSOR_SIZE=24
 ## then uncomment and adjust.
 ##
 
-XDG_CURRENT_DESKTOP=labwc:wlroots
-XDG_SESSION_TYPE=wayland
-XDG_SESSION_DESKTOP=labwc
 XDG_DATA_DIRS=/var/lib/flatpak/exports/share:$HOME/.local/share/flatpak/exports/share${XDG_DATA_DIRS:+:$XDG_DATA_DIRS}:/usr/local/share:/usr/share
 
-
-CLUTTER_BACKEND=wayland
-SDL_VIDEODRIVER=wayland,x11
-SDL_AUDIODRIVER=pipewire
-QT_QPA_PLATFORM=wayland
-GDK_BACKEND=wayland
-MOZ_ENABLE_WAYLAND=1
-QT_QPA_PLATFORMTHEME=qt6ct
-
-
+XDG_CURRENT_DESKTOP=lxqt:wlroots
+XDG_SESSION_TYPE=wayland
+XDG_SESSION_DESKTOP=lxqt
 
 _JAVA_AWT_WM_NONREPARENTING=1
 NO_AT_BRIDGE=1
@@ -92,4 +82,3 @@ GTK_USE_PORTAL=0
 ##
 
 # LABWC_FALLBACK_OUTPUT=NOOP-fallback
-

@@ -2,18 +2,18 @@
   <!-- Themes -->
   <core>
     <gap>16</gap>
-    <decoration>server</decoration>
+    <decoration>client</decoration>
     <adaptiveSync>yes</adaptiveSync>
     <reuseOutputMode>yes</reuseOutputMode>
   </core>
   <theme>
     <name>noctalia</name>
-    <cornerRadius>4</cornerRadius>
+    <cornerRadius>8</cornerRadius>
     <resistance>
       <screenEdgeStrength>20</screenEdgeStrength>
     </resistance>
     <icon>Papirus-Dark</icon>
-    <maximizedDecoration>none</maximizedDecoration>
+    <maximizedDecoration>titlebar</maximizedDecoration>
     <dropShadows>yes</dropShadows>
     <dropShadowsOnTiled>yes</dropShadowsOnTiled>
     <font place="ActiveWindow">
@@ -56,19 +56,25 @@
     <repeatDelay>600</repeatDelay>
     <!-- KeyBinds -->
     <keybind key="W-t">
-      <action name="Execute" command="foot" />
+      <action name="Execute" command="lxqt-qdbus run qterminal" />
     </keybind>
     <keybind key="W-e">
-      <action name="Execute" command="pcmanfm" />
+      <action name="Execute" command="pcmanfm-qt" />
     </keybind>
     <keybind key="W-b">
       <action name="Execute" command="firefox" />
     </keybind>
-    <keybind key="W-r">
+    <keybind key="C-S-r">
       <action name="Execute" command="labwc -r" />
     </keybind>
     <keybind key="W-x">
-      <action name="Execute" command="noctalia msg panel-toggle session" />
+      <action name="Execute" command="lxqt-leave" />
+    </keybind>
+    <keybind key="W-r">
+      <action name="Execute" command="lxqt-runner" />
+    </keybind>
+    <keybind key="W-l">
+      <action name="Execute" command="lxqt-leave --lockscreen" />
     </keybind>
     <keybind key="XF86AudioLowerVolume">
       <action name="Execute" command="pamixer -d 5" />
@@ -86,10 +92,10 @@
       <action name="ToggleFullscreen" />
     </keybind>
     <keybind key="Super_L" onRelease="yes">
-      <action name="Execute" command="noctalia msg panel-toggle launcher"/>
+      <action name="Execute" command="lxqt-qdbus openmenu" />
     </keybind>
     <keybind key="Print">
-      <action name="Execute" command="noctalia msg screenshot-region" />
+      <action name="Execute" command="lxqt-qdbus run screengrab -r" />
     </keybind>
     <keybind key="A-Tab">
       <action name="NextWindow" />
@@ -224,7 +230,10 @@
   </focus>
   <snapping>
     <range inner="1" outer="1" />
-    <topMaximize>no</topMaximize>
+    <topMaximize>yes</topMaximize>
+    <overlay>
+      <enabled>yes</enabled>
+    </overlay>
   </snapping>
   <desktops>
     <popupTime>1000</popupTime>
@@ -242,6 +251,7 @@
       <naturalScroll>no</naturalScroll>
       <accelProfile>flat</accelProfile>
       <tap>yes</tap>
+      <calibrationMatrix>1 0 0 0 1 0</calibrationMatrix>
     </device>
   </libinput>
   <mouse>
@@ -370,19 +380,126 @@
       </mousebind>
     </context>
   </mouse>
-  <!-- Window Rule -->
+  <windowRules>
+    <windowRule identifier="lxqt-panel" matchOnce="true">
+      <skipTaskbar>yes</skipTaskbar>
+      <skipWindowSwitcher>yes</skipWindowSwitcher>
+      <action name="MoveTo" x="0" y="5" />
+      <action name="ToggleAlwaysOnTop" />
+    </windowRule>
+
+    <windowRule title="pcmanfm-desktop*">
+      <skipTaskbar>yes</skipTaskbar>
+      <skipWindowSwitcher>yes</skipWindowSwitcher>
+      <fixedPosition>yes</fixedPosition>
+      <action name="MoveTo" x="0" y="0" />
+      <action name="ToggleAlwaysOnBottom" />
+    </windowRule>
+
+    <windowRule identifier="lxqt-runner">
+      <skipTaskbar>yes</skipTaskbar>
+      <skipWindowSwitcher>yes</skipWindowSwitcher>
+      <action name="ToggleAlwaysOnTop" />
+    </windowRule>
+
+    <windowRule identifier="lxqt-notificationd">
+      <skipTaskbar>yes</skipTaskbar>
+      <skipWindowSwitcher>yes</skipWindowSwitcher>
+      <action name="ToggleAlwaysOnTop" />
+    </windowRule>
+
+    <windowRule identifier="lxqt-policykit-agent">
+      <skipTaskbar>yes</skipTaskbar>
+      <skipWindowSwitcher>yes</skipWindowSwitcher>
+      <action name="AutoPlace" policy="center" />
+      <action name="ToggleAlwaysOnTop" />
+    </windowRule>
+
+    <windowRule identifier="lxqt-sudo">
+      <skipTaskbar>yes</skipTaskbar>
+      <skipWindowSwitcher>yes</skipWindowSwitcher>
+      <action name="AutoPlace" policy="center" />
+      <action name="ToggleAlwaysOnTop" />
+    </windowRule>
+
+    <windowRule identifier="lxqt-openssh-askpass">
+      <skipTaskbar>yes</skipTaskbar>
+      <skipWindowSwitcher>yes</skipWindowSwitcher>
+      <action name="AutoPlace" policy="center" />
+      <action name="ToggleAlwaysOnTop" />
+    </windowRule>
+
+    <windowRule identifier="lxqt-admin-user-helper">
+      <skipTaskbar>yes</skipTaskbar>
+      <skipWindowSwitcher>yes</skipWindowSwitcher>
+      <action name="AutoPlace" policy="center" />
+      <action name="ToggleAlwaysOnTop" />
+    </windowRule>
+
+    <windowRule identifier="lxqt-leave">
+      <skipTaskbar>yes</skipTaskbar>
+      <skipWindowSwitcher>yes</skipWindowSwitcher>
+      <action name="AutoPlace" policy="center" />
+      <action name="ToggleAlwaysOnTop" />
+    </windowRule>
+
+    <windowRule identifier="lxqt-config*">
+      <action name="AutoPlace" policy="center" />
+    </windowRule>
+
+    <windowRule identifier="lxqt-admin*">
+      <action name="AutoPlace" policy="center" />
+    </windowRule>
+
+    <windowRule identifier="lxqt-about">
+      <action name="AutoPlace" policy="center" />
+    </windowRule>
+
+    <windowRule identifier="lxqt-archiver">
+      <action name="AutoPlace" policy="center" />
+    </windowRule>
+
+    <windowRule identifier="lximage-qt">
+      <action name="AutoPlace" policy="center" />
+    </windowRule>
+
+    <windowRule identifier="screengrab">
+      <action name="AutoPlace" policy="center" />
+    </windowRule>
+
+    <windowRule identifier="labwc-tweaks">
+      <action name="AutoPlace" policy="center" />
+    </windowRule>
+
+    <windowRule identifier="pcmanfm-qt">
+      <action name="AutoPlace" policy="center" />
+    </windowRule>
+
+    <windowRule identifier="qterminal">
+      <action name="AutoPlace" policy="center" />
+    </windowRule>
+  </windowRules>
+
+  <windowRules>
+    <windowRule identifier="lxqt-clip" serverDecoration="no" skipTaskbar="yes" fixedPosition="yes">
+      <action name="AutoPlace" policy="center"/>
+      <action name="ToggleOmnipresent"/>
+      <action name="ToggleAlwaysOnTop"/>
+    </windowRule>
+  </windowRules>
+
   <placement>
     <policy>cascade</policy>
   </placement>
   <magnifier>
+    <width>400</width>
+    <height>400</height>
+    <initScale>2.0</initScale>
+    <increment>0.2</increment>
     <useFilter>yes</useFilter>
   </magnifier>
   <resize>
-    <popupShow>always</popupShow>
+    <popupShow>never</popupShow>
+    <drawContents>yes</drawContents>
   </resize>
-  <windowRule title="*">
-    <fixedPosition>yes</fixedPosition>
-    <center>yes</center>
-    <float>yes</float>
-  </windowRule>
 </labwc_config>

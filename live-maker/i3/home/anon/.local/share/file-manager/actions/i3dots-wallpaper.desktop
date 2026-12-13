@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Action
+Name=Wallpaper i3
+Icon=user-desktop
+Profiles=on_images;
+
+[X-Action-Profile on_images]
+MimeTypes=image/*;video/*;
+Exec=/bin/bash -c '$HOME/.config/i3dots/packages/i3dots/bin/wp_context_menu.sh "%f"'

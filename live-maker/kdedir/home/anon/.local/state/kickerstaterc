@@ -1,0 +1,16 @@
+InstalledApps=emacsclient.desktop,emacs.desktop,geany.desktop,yad-icon-browser.desktop,org.kde.kate.desktop,gnome-genius.desktop,qalculate-gtk.desktop,io.github.Qalculate.qalculate-qt.desktop,epic-games-launcher.desktop,io.github.Faugus.faugus-launcher.desktop,heroic.desktop,ru.linux_gaming.PortProton.desktop,gimp.desktop,org.kde.gwenview.desktop,org.kde.krita.desktop,lximage-qt.desktop,org.kde.okular.desktop,org.xfce.ristretto.desktop,screengrab.desktop,org.kde.khelpcenter.desktop,org.kde.kinfocenter.desktop,chromium.desktop,firefox.desktop,vesktop.desktop,waterfox.desktop,gpu-screen-recorder.desktop,mpv.desktop,pavucontrol-qt.desktop,smartcode-stremio.desktop,vlc.desktop,org.pulseaudio.pavucontrol.desktop,org.kde.okular.desktop,nm-connection-editor.desktop,Alacritty.desktop,arandr.desktop,btop.desktop,ccsm.desktop,pcmanfm-qt-desktop-pref.desktop,network.cycles.wdisplays.desktop,org.kde.dolphin.desktop,emerald-theme-manager.desktop,footclient.desktop,foot-server.desktop,foot.desktop,gmrun.desktop,gparted.desktop,htop.desktop,org.freedesktop.IBus.Setup.desktop,org.kde.kinfocenter.desktop,iruka-xbps.desktop,jgmenu.desktop,org.kde.konsole.desktop,kpm.desktop,kvantummanager.desktop,labwc_tweaks.desktop,cups.desktop,org.kde.kmenuedit.desktop,neko-apps.desktop,neko-kernel-manager.desktop,niri-settings.desktop,dev.noctalia.Noctalia.desktop,obconf.desktop,obconf-qt.desktop,pcmanfm.desktop,pavucontrol-qt.desktop,qps.desktop,qt6ct.desktop,qterminal-drop.desktop,qterminal.desktop,sddm_conf.desktop,spacefm.desktop,org.kde.plasma-systemmonitor.desktop,systemsettings.desktop,tint2conf.desktop,tint2.desktop,lxqt-admin-user.desktop,uxterm.desktop,virt-manager.desktop,org.pulseaudio.pavucontrol.desktop,xterm.desktop,yad-settings.desktop,org.kde.ark.desktop,io.elementary.calculator.desktop,org.gnome.Calculator.desktop,emacsclient.desktop,emacs.desktop,org.kde.plasma.emojier.desktop,galculator.desktop,geany.desktop,gnome-genius.desktop,iruka-xbps.desktop,org.kde.kate.desktop,kpm.desktop,kvantummanager.desktop,lxqt-clip.desktop,lxqt-archiver.desktop,neko-store.desktop,pcmanfm-qt.desktop,plank.desktop,ru.linux_gaming.PortProton.desktop,qalculate-gtk.desktop,io.github.Qalculate.qalculate-qt.desktop,roxterm.desktop,spacefm.desktop,spacefm-find.desktop,org.kde.spectacle.desktop,xarchiver.desktop,rofi.desktop,rofi-theme-selector.desktop
+
+[Application][epic-games-launcher.desktop]
+FirstSeen=2026,12,12
+
+[Application][lxqt-clip.desktop]
+FirstSeen=2026,12,12
+
+[Application][pavucontrol-qt.desktop]
+FirstSeen=2026,12,12
+
+[Application][sddm_conf.desktop]
+FirstSeen=2026,12,12
+
+[Application][virt-manager.desktop]
+FirstSeen=2026,12,12

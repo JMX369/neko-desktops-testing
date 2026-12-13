@@ -1,0 +1,7 @@
+[Libinput][0][14373][ USB OPTICAL MOUSE]
+PointerAcceleration=0.000
+PointerAccelerationProfile=1
+
+[Mouse]
+X11LibInputXAccelProfileFlat=true
+cursorTheme=Bibata-Gruvbox

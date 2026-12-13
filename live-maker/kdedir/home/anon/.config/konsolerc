@@ -1,0 +1,13 @@
+[General]
+ConfigVersion=1
+
+[KonsoleWindow]
+AllowMenuAccelerators=true
+EnableSecuritySensitiveDBusAPI=true
+FocusFollowsMouse=true
+ListenForZModemTerminalCodes=true
+ShowWindowTitleOnTitleBar=true
+UseSingleInstance=true
+
+[UiSettings]
+ColorScheme=

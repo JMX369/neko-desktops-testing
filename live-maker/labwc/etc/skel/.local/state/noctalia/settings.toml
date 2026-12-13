@@ -324,11 +324,11 @@ polkit_agent = true
 builtin = "Gruvbox"
 community_palette = "Matecito"
 custom_palette = "4-ts"
-source = "wallpaper"
+source = "community"
 wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
-    builtin_ids = [ "alacritty", "btop", "cava", "foot", "gtk3", "gtk4", "kitty", "labwc", "qt" ]
+    builtin_ids = [ "btop", "cava", "foot", "qt" ]
 
 [wallpaper]
 directory = "/usr/share/wallpapers"

@@ -7,7 +7,7 @@
     <reuseOutputMode>yes</reuseOutputMode>
   </core>
   <theme>
-    <name>noctalia</name>
+    <name>Matecito-openbox-themes</name>
     <cornerRadius>4</cornerRadius>
     <resistance>
       <screenEdgeStrength>20</screenEdgeStrength>
